@@ -1,0 +1,15 @@
+app,users,protocol,ports,connection,auth,owner_known,data_class,hosting,notes
+CAD license server (FlexLM),180,tcp,27000-27009,client-initiated,none,yes,internal,on-prem,license checkout from CAD clients
+Project file share (SMB),390,tcp,445,client-initiated,ad-kerberos,yes,confidential,on-prem,large CAD files
+Timesheet web app,400,tcp,443,client-initiated,saml,yes,internal,on-prem,already behind SSO
+Revit server,95,tcp,80/443,client-initiated,ad-kerberos,yes,confidential,on-prem,
+Plotter fleet admin,4,tcp,443,client-initiated,local-accounts,no,internal,on-prem,shared admin password
+Legacy accounting (thick client),12,tcp,1433,client-initiated,sql-auth,yes,restricted,on-prem,direct SQL from client
+VoIP softphones,350,udp,5060/10000-20000,server-initiated,none,yes,internal,on-prem,callbacks to clients
+SCCM / endpoint management,400,tcp,443/10123,server-initiated,ad-kerberos,yes,internal,on-prem,server pushes to clients
+Jira (cloud),210,tcp,443,client-initiated,saml,yes,internal,saas,already SaaS
+Structural analysis cluster (SSH),22,tcp,22,client-initiated,ssh-keys,yes,confidential,on-prem,engineers submit jobs
+Engineering wiki,300,tcp,443,client-initiated,ldap,no,internal,on-prem,owner left the firm
+Printer release station,400,tcp,9100,client-initiated,none,no,internal,on-prem,
+Remote desktop to lab PCs,40,tcp,3389,client-initiated,ad-kerberos,yes,confidential,on-prem,
+Backup console,3,tcp,443,client-initiated,local-accounts,yes,restricted,on-prem,admins only
