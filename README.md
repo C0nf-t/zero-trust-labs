@@ -15,15 +15,26 @@ Hands-on labs on **Zero Trust** with **Zscaler (ZIA, ZPA)** and **Palo Alto Pris
 | Frameworks | NIST SP 800-207, CISA Zero Trust Maturity Model 2.0, NIST SP 1800-35 |
 
 ## Labs
+One vendor at a time: the Palo Alto and Zscaler labs are separate tracks. Lab numbers stay the same.
+
+### Zero Trust foundations (before choosing a vendor)
 | # | Lab | Client (fictional) | Industry | Tools | Rotation ID | Status | Cost |
 |---|---|---|---|---|---|---|---|
 | 01 | [Legacy VPN to ZTNA Readiness](labs/01-vpn-to-ztna-readiness/) | Arcline Structural Engineering | Architecture & engineering | Python, app inventory | ZT-01 | Brief ready | 🟢 |
-| 02 | ZIA URL & Cloud App Policy by Role (Terraform) | — | Travel agency | Terraform (zia provider), validate only | ZT-02 | Brief coming | 🟢 |
-| 03 | ZPA App Segments for Contractors (Terraform) | — | Design studio | Terraform (zpa provider), validate only | ZT-03 | Brief coming | 🟢 |
-| 04 | Prisma Access Mobile User Design | — | Regional bank | Design doc, config as code | ZT-04 | Brief coming | 🟢 |
 | 05 | Identity & Device Posture Policy Engine | — | Consultancy | Python policy simulator | ZT-05 | Brief coming | 🟢 |
 | 06 | Zero Trust Architecture for a Merger: Segmentation Testing | — | Merger (two firms) | Python, test plans | ZT-06 | Brief coming | 🟢 |
 | 07 | [Vendor Access: VPN to ZTNA, with NAC](labs/07-vendor-access-ztna-nac/) | Larkspur Compute | AI inference provider | Python, policy simulation | ZT-07 | Brief ready | 🟢 |
+
+### Palo Alto Prisma Access
+| # | Lab | Client (fictional) | Industry | Tools | Rotation ID | Status | Cost |
+|---|---|---|---|---|---|---|---|
+| 04 | Prisma Access Mobile User Design | — | Regional bank | Design doc, config as code | ZT-04 | Brief coming | 🟢 |
+
+### Zscaler
+| # | Lab | Client (fictional) | Industry | Tools | Rotation ID | Status | Cost |
+|---|---|---|---|---|---|---|---|
+| 02 | ZIA URL & Cloud App Policy by Role (Terraform) | — | Travel agency | Terraform (zia provider), validate only | ZT-02 | Brief coming | 🟢 |
+| 03 | ZPA App Segments for Contractors (Terraform) | — | Design studio | Terraform (zpa provider), validate only | ZT-03 | Brief coming | 🟢 |
 
 *Briefs marked "coming" are written just before I start each lab, so each lab can build on what the previous one taught.*
 
