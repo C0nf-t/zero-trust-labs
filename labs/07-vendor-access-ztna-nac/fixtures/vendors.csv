@@ -1,0 +1,6 @@
+vendor_id,vendor,purpose,needs_host,needs_service,contract_end,sponsor,max_session_hours
+V01,Coldwater Cooling,Coolant loop monitoring,10.90.4.10,tcp/443,2027-06-30,dc-ops,2
+V02,Bracket Remote Hands,Switch and server swaps,10.90.0.20,tcp/22,2027-03-31,dc-ops,4
+V03,Tallgrass Optics,Transceiver support,10.90.0.30,tcp/443,2026-10-31,netsec,2
+V04,Meadow Power Systems,PDU firmware,10.90.5.15,tcp/443,2027-01-31,facilities,2
+V05,Finch Staffing,Contract network engineers,10.10.50.10,tcp/22,2027-04-30,netsec,8

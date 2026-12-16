@@ -1,0 +1,8 @@
+account,vendor_id,allowed_dst,allowed_service,mfa,shared,enabled,last_login
+coldwater-noc,V01,10.90.0.0/16,any,no,yes,yes,2026-12-14
+bracket-jlee,V02,10.90.0.20/32,tcp/22,yes,no,yes,2026-12-13
+bracket-mortiz,V02,10.90.0.20/32,tcp/22,yes,no,yes,2026-08-02
+tallgrass-support,V03,10.90.0.30/32,tcp/443,yes,no,yes,2026-12-09
+meadow-svc,V04,10.90.5.0/24,tcp/443,yes,no,yes,2026-12-01
+finch-rpatel,V05,10.10.50.10/32,tcp/22,yes,no,yes,2026-12-15
+finch-dkim,V05,10.0.0.0/8,any,yes,no,yes,2026-12-15

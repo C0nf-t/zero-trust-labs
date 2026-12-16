@@ -23,6 +23,7 @@ Hands-on labs on **Zero Trust** with **Zscaler (ZIA, ZPA)** and **Palo Alto Pris
 | 04 | Prisma Access Mobile User Design | — | Regional bank | Design doc, config as code | ZT-04 | Brief coming | 🟢 |
 | 05 | Identity & Device Posture Policy Engine | — | Consultancy | Python policy simulator | ZT-05 | Brief coming | 🟢 |
 | 06 | Zero Trust Architecture for a Merger: Segmentation Testing | — | Merger (two firms) | Python, test plans | ZT-06 | Brief coming | 🟢 |
+| 07 | [Vendor Access: VPN to ZTNA, with NAC](labs/07-vendor-access-ztna-nac/) | Larkspur Compute | AI inference provider | Python, policy simulation | ZT-07 | Brief ready | 🟢 |
 
 *Briefs marked "coming" are written just before I start each lab, so each lab can build on what the previous one taught.*
 

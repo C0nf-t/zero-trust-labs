@@ -1,0 +1,8 @@
+start,account,source_country,dst,service,hours
+2026-12-08T14:00Z,coldwater-noc,US,10.90.4.10,tcp/443,1.0
+2026-12-09T03:12Z,tallgrass-support,US,10.90.0.30,tcp/443,6.5
+2026-12-13T07:05Z,bracket-jlee,US,10.90.0.20,tcp/22,3.2
+2026-12-14T14:00Z,coldwater-noc,US,10.90.4.10,tcp/443,0.8
+2026-12-14T14:20Z,coldwater-noc,NL,10.90.1.22,tcp/443,2.6
+2026-12-15T13:00Z,finch-rpatel,US,10.10.50.10,tcp/22,7.5
+2026-12-15T13:10Z,finch-dkim,US,10.40.3.17,tcp/22,1.1

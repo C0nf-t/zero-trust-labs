@@ -1,0 +1,8 @@
+timestamp,mac,location,method,claimed_type,observed_os,observed_behavior,assigned_vlan
+2026-12-15T13:01Z,02:00:00:aa:10:01,DC-Central row A,802.1X EAP-TLS,corp-laptop,macOS,normal,corp
+2026-12-15T13:04Z,02:00:00:aa:10:02,DC-Central row C,MAB,pdu,embedded,SNMP to collector,facilities
+2026-12-15T13:09Z,02:00:00:aa:10:03,DC-Central row C,MAB,pdu,Windows 11,DNS and web browsing,facilities
+2026-12-15T13:15Z,02:00:00:aa:10:04,HQ Wi-Fi,802.1X PEAP-MSCHAPv2,corp-laptop,Windows 11,normal,corp
+2026-12-15T13:22Z,02:00:00:aa:10:05,DC-North row B,802.1X EAP-TLS,vendor-laptop,Windows 11,normal,corp
+2026-12-15T13:30Z,02:00:00:aa:10:06,HQ lobby Wi-Fi,guest portal,guest,iOS,internet only,guest
+2026-12-15T13:41Z,02:00:00:aa:10:07,DC-North row B,MAB,camera,embedded,RTSP to recorder,facilities
